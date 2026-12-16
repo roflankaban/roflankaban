@@ -30,13 +30,9 @@ I am currently open to IT developer and internship opportunities.
 <br>Real-time multi-device synchronized media slideshow server designed for triptych playback across desktop and mobile browsers on a local network. Includes two PIN-isolated rooms with session auth, balanced 50/50 non-repeating photo/video queues, canvas-mirrored video panels with continuous drift correction, an in-memory FFmpeg-blurred login backdrop with rotating short-lived tokens, and a zero-dependency ANSI/UTF-8 terminal dashboard.
 *Tech used: Node.js, Express, Socket.IO, EJS, FFmpeg, HTML5 Canvas, CSS3.*
 
-**Country Info Dashboard** | [**Live Demo**](https://roflankaban.github.io/) | [**Source Code**](https://github.com/roflankaban/Country-Info)
+**Country Info Dashboard** | [**Live Demo**](https://roflankaban.github.io/Country-Info/) | [**Source Code**](https://github.com/roflankaban/Country-Info)
 <br>React single-page application fetching live REST country data with searchable and sortable tables, client-side routing to detailed country pages, and a Redux-managed favorites list persisted in local storage.
 *Tech used: React, Redux, React Router, TypeScript, CSS3.*
-
-**Password-Protected Slideshow (Flask)** | [**Source Code**](https://github.com/roflankaban/slide-show)
-<br>Earlier Flask web application for sharing protected image slideshow collections after user authentication.
-*Tech used: Python, Flask, HTML, CSS, JavaScript.*
 
 ---
 
