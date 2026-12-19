@@ -22,6 +22,10 @@ I am currently open to IT developer and internship opportunities.
 
 ### 🚀 Featured Projects
 
+**Hoitotyö Korteissa** | [**Source Code**](https://github.com/roflankaban/hoitotyo-kortit)
+<br>Bilingual (Finnish / Ukrainian) visual study-card web application featuring 118 structured clinical, pharmacology, and dosage-calculation cards with custom flat-vector SVG medical illustrations. Includes an instant FI / FI+UK / UK switcher, bilingual search and mastery filters, 3D Flip and Blur-to-Reveal active-recall flashcards with `localStorage` progress tracking, a 5-mode quiz trainer (including interactive clinical math with formula hints and step-by-step solutions), and a zero-dependency Node.js server with HMAC-SHA256 `HttpOnly` cookie authentication, timing-safe password verification, and per-IP rate limiting behind Caddy.
+*Tech used: React 19, TypeScript, Vite, Node.js, HTML5, CSS3, SVG, Caddy.*
+
 **Ajopäiväkirja Schedule** | [**Source Code**](https://github.com/roflankaban/ajopaivakirja-schedule)
 <br>Self-hosted multi-user PWA for viewing and managing bus driver work shifts parsed from Finnish **Ajopäiväkirja** PDF schedules and **Palkkalaskelma** payslips. Features client-side `pdf.js` parsing, ALT–AKT TES salary estimation and audit, HSL stops & depots with Maps links, background Web Push shift reminders (`pywebpush` + Service Worker), `.ics` calendar export, PBKDF2-SHA256 authentication with SMTP email recovery, SQLite WAL persistence, and a Material 3 UI localized in 5 languages (including Arabic RTL).
 *Tech used: Python, JavaScript (ES6+, Service Worker), SQLite (WAL), Web Push API, pdf.js, HTML5, CSS3.*
